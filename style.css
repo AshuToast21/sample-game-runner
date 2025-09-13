@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #d0f4f7;
+}
+
+#gameCanvas {
+  display: block;
+  margin: auto;
+  background: linear-gradient(to top, #d0f4f7 70%, #a0d8f1 100%);
+  border: 3px solid #222;
+}
